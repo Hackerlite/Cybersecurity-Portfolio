@@ -1,0 +1,35 @@
+# Cybersecurity Portfolio
+
+Hands-on labs and study notes from my cybersecurity learning path - working towards AI Security.
+All testing was done in my own isolated home lab (VirtualBox Host-only network) on deliberately
+vulnerable practice systems.
+
+## Lab setup
+
+| Machine | Role | Network |
+|---|---|---|
+| Kali Linux (VirtualBox) | Attacker / analyst | NAT (internet) + Host-only 192.168.56.101 |
+| Metasploitable 2 | Vulnerable target (incl. DVWA) | Host-only only, 192.168.56.102 |
+
+## Contents
+
+| # | Lab / Notes | Skills |
+|---|---|---|
+| 01 | [Home lab - Nmap scan of Metasploitable 2](01-home-lab/nmap-scan.md) ([build evidence](01-home-lab/lab-evidence.md)) | Virtualisation, network isolation, Nmap, risk rating |
+| 02 | [Common ports and services cheat sheet](02-ports-cheat-sheet.md) | Ports, protocols, secure alternatives |
+| 03 | [Wireshark traffic analysis](03-wireshark-lab.md) | Packet capture, TCP handshake, TLS, display filters |
+| 04 | [DVWA - SQL injection and XSS](04-dvwa-web-lab.md) | OWASP Top 10, source code review, secure coding fixes |
+| 05 | [Security principles, business continuity and incident response](05-security-principles-bc-ir.md) | CIA, risk, controls, BCP/DRP, NIST IR |
+| 06 | [Linux networking commands](06-networking-commands-lab.md) | ip, ping, arp, traceroute, dig, ss |
+| 07 | [DVWA - brute force login](07-dvwa-brute-force-lab.md) | Authentication flaws, rate limiting, password hashing |
+
+## Certifications
+
+- Fortinet NSE 1 Certified in Cybersecurity (Nov 2026)
+- Cisco Networking Basics (Nov 2026)
+- Cisco Introduction to Cybersecurity
+
+## Ethics
+
+Everything here was performed only on systems I own, inside an isolated lab.
+Never test systems without written permission.
