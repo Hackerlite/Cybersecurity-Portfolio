@@ -22,6 +22,7 @@ vulnerable practice systems.
 | 05 | [Security principles, business continuity and incident response](05-security-principles-bc-ir.md) | CIA, risk, controls, BCP/DRP, NIST IR |
 | 06 | [Linux networking commands](06-networking-commands-lab.md) | ip, ping, arp, traceroute, dig, ss |
 | 07 | [DVWA - brute force login](07-dvwa-brute-force-lab.md) | Authentication flaws, rate limiting, password hashing |
+| 08 | [Log analysis - detecting a brute force login](08-log-analysis-lab.md) | SOC triage, auth.log and Apache logs, incident ticket |
 
 ## Certifications
 
