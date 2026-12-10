@@ -27,6 +27,7 @@ vulnerable practice systems.
 ## Certifications
 
 - Fortinet NSE 1 Certified in Cybersecurity (Nov 2026)
+- Fortinet NSE 2 Certified in Cybersecurity (Dec 2026)
 - Cisco Networking Basics (Nov 2026)
 - Cisco Introduction to Cybersecurity
 
