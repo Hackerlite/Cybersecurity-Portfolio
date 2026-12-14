@@ -11,6 +11,10 @@ vulnerable practice systems.
 | Kali Linux (VirtualBox) | Attacker / analyst | NAT (internet) + Host-only 192.168.56.101 |
 | Metasploitable 2 | Vulnerable target (incl. DVWA) | Host-only only, 192.168.56.102 |
 
+## Featured project
+
+**[Project 1 - Building and Testing a Cybersecurity Home Lab](PROJECT-1-home-lab.md)**: lab design, 6 activities, 9 findings with fixes, and the same attacks seen from the attacker's and the defender's side.
+
 ## Contents
 
 | # | Lab / Notes | Skills |
@@ -23,6 +27,7 @@ vulnerable practice systems.
 | 06 | [Linux networking commands](06-networking-commands-lab.md) | ip, ping, arp, traceroute, dig, ss |
 | 07 | [DVWA - brute force login](07-dvwa-brute-force-lab.md) | Authentication flaws, rate limiting, password hashing |
 | 08 | [Log analysis - detecting a brute force login](08-log-analysis-lab.md) | SOC triage, auth.log and Apache logs, incident ticket |
+| 09 | [Host firewall with iptables](09-iptables-firewall-lab.md) | iptables, DROP vs REJECT, implicit deny, UFW |
 
 ## Certifications
 
