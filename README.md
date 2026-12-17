@@ -29,6 +29,7 @@ vulnerable practice systems.
 | 08 | [Log analysis - detecting a brute force login](08-log-analysis-lab.md) | SOC triage, auth.log and Apache logs, incident ticket |
 | 09 | [Host firewall with iptables](09-iptables-firewall-lab.md) | iptables, DROP vs REJECT, implicit deny, UFW |
 | 10 | [Cloud and container security lab](https://github.com/Hackerlite/cloud-container-security-lab) (separate repo) | Docker non-root, --privileged risk, AWS IAM least privilege, CloudTrail analysis, Python, Git secrets hygiene |
+| 11 | [Forensics: evidence integrity with hashing](11-forensics-evidence-hashing-lab.md) | SHA-256, tamper detection, chain of custody |
 
 ## Certifications
 
