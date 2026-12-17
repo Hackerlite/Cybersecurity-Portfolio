@@ -28,6 +28,7 @@ vulnerable practice systems.
 | 07 | [DVWA - brute force login](07-dvwa-brute-force-lab.md) | Authentication flaws, rate limiting, password hashing |
 | 08 | [Log analysis - detecting a brute force login](08-log-analysis-lab.md) | SOC triage, auth.log and Apache logs, incident ticket |
 | 09 | [Host firewall with iptables](09-iptables-firewall-lab.md) | iptables, DROP vs REJECT, implicit deny, UFW |
+| 10 | [Cloud and container security lab](https://github.com/Hackerlite/cloud-container-security-lab) (separate repo) | Docker non-root, --privileged risk, AWS IAM least privilege, CloudTrail analysis, Python, Git secrets hygiene |
 
 ## Certifications
 
