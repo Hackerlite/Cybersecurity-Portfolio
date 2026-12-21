@@ -31,6 +31,7 @@ vulnerable practice systems.
 | 10 | [Cloud and container security lab](https://github.com/Hackerlite/cloud-container-security-lab) (separate repo) | Docker non-root, --privileged risk, AWS IAM least privilege, CloudTrail analysis, Python, Git secrets hygiene |
 | 11 | [Forensics: evidence integrity with hashing](11-forensics-evidence-hashing-lab.md) | SHA-256, tamper detection, chain of custody |
 | 12 | [Risk register for a home lab](12-risk-register-lab.md) ([Word version](12-risk-register-lab.docx)) | Threat vs vulnerability vs risk, likelihood x impact scoring, risk treatment |
+| 13 | [Forensics: file metadata and timestamps](13-forensics-metadata-lab.md) | stat, timestomping, EXIF, exiftool, time zones |
 
 ## Certifications
 
