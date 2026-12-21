@@ -30,6 +30,7 @@ vulnerable practice systems.
 | 09 | [Host firewall with iptables](09-iptables-firewall-lab.md) | iptables, DROP vs REJECT, implicit deny, UFW |
 | 10 | [Cloud and container security lab](https://github.com/Hackerlite/cloud-container-security-lab) (separate repo) | Docker non-root, --privileged risk, AWS IAM least privilege, CloudTrail analysis, Python, Git secrets hygiene |
 | 11 | [Forensics: evidence integrity with hashing](11-forensics-evidence-hashing-lab.md) | SHA-256, tamper detection, chain of custody |
+| 12 | [Risk register for a home lab](12-risk-register-lab.md) ([Word version](12-risk-register-lab.docx)) | Threat vs vulnerability vs risk, likelihood x impact scoring, risk treatment |
 
 ## Certifications
 
