@@ -90,9 +90,3 @@ Redundancy: RAID, UPS/generator, failover servers, load balancers.
 | Eradication | Remove malware, reset passwords, patch the entry point |
 | Recovery | Restore from offline backups within the RTO |
 | Lessons learned | Entry was a phishing email -> more training and email filtering |
-
----
-
-## Self-check
-- Part 1 quiz: 5/6 (mixed up vulnerability and risk - fixed above).
-- Part 2 quiz: 4/5 (mixed up incremental and differential - fixed above).
