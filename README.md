@@ -32,6 +32,7 @@ vulnerable practice systems.
 | 11 | [Forensics: evidence integrity with hashing](11-forensics-evidence-hashing-lab.md) | SHA-256, tamper detection, chain of custody |
 | 12 | [Risk register for a home lab](12-risk-register-lab.md) ([Word version](12-risk-register-lab.docx)) | Threat vs vulnerability vs risk, likelihood x impact scoring, risk treatment |
 | 13 | [Forensics: file metadata and timestamps](13-forensics-metadata-lab.md) | stat, timestomping, EXIF, exiftool, time zones |
+| 14 | [Forensics: recovering deleted files](14-forensics-file-carving-lab.md) | dd, file carving, foremost, hash verification, secure wiping |
 
 ## Certifications
 
