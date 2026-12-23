@@ -33,6 +33,7 @@ vulnerable practice systems.
 | 12 | [Risk register for a home lab](12-risk-register-lab.md) ([Word version](12-risk-register-lab.docx)) | Threat vs vulnerability vs risk, likelihood x impact scoring, risk treatment |
 | 13 | [Forensics: file metadata and timestamps](13-forensics-metadata-lab.md) | stat, timestomping, EXIF, exiftool, time zones |
 | 14 | [Forensics: recovering deleted files](14-forensics-file-carving-lab.md) | dd, file carving, foremost, hash verification, secure wiping |
+| 15 | [Forensics: investigating a USB image with Autopsy](15-forensics-autopsy-windows-lab.md) | Autopsy, deleted file recovery, hash verification, evidence contamination |
 
 ## Certifications
 
